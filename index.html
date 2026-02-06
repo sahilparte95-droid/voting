@@ -1,0 +1,112 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voting Awareness & Electoral Literacy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🗳️ VoteSmart</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#importance">Why Vote</a>
+        <a href="#process">How to Vote</a>
+        <a href="#literacy">Literacy</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <select onchange="changeLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+    </select>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero fade">
+    <h2 id="heroTitle">Your Vote. Your Voice. Your Power.</h2>
+    <p id="heroText">
+        Electoral literacy empowers citizens to make informed democratic decisions.
+    </p>
+    <button onclick="showMessage()">Start Learning</button>
+</section>
+
+<!-- WHY VOTE -->
+<section id="importance" class="card-section fade">
+    <h2>Why Voting Matters</h2>
+    <div class="cards">
+        <div class="card">Democracy survives when citizens vote.</div>
+        <div class="card">Voting protects your rights.</div>
+        <div class="card">Change begins with informed choices.</div>
+    </div>
+</section>
+
+<!-- HOW TO VOTE -->
+<section id="process" class="gradient-section fade">
+    <h2>How to Vote</h2>
+    <ol>
+        <li>Register as a voter</li>
+        <li>Verify voter ID</li>
+        <li>Visit polling station</li>
+        <li>Cast your vote</li>
+        <li>Confirm using VVPAT</li>
+    </ol>
+</section>
+
+<!-- ELECTORAL LITERACY -->
+<section id="literacy" class="card-section fade">
+    <h2>Electoral Literacy</h2>
+    <div class="cards">
+        <div class="card">Age 18+ citizens can vote</div>
+        <div class="card">NOTA is a legal choice</div>
+        <div class="card">Voting is confidential</div>
+    </div>
+</section>
+
+<!-- MYTHS VS FACTS -->
+<section class="card-section fade">
+    <h2>Myths vs Facts</h2>
+    <div class="cards">
+        <div class="card">❌ My vote doesn’t matter<br>✅ Every vote counts</div>
+        <div class="card">❌ Voting is unsafe<br>✅ Elections are protected</div>
+        <div class="card">❌ Results are fixed<br>✅ Transparent systems exist</div>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="gradient-section fade">
+    <h2>Quick Voting Quiz</h2>
+    <p>Who can vote in India?</p>
+    <button onclick="checkAnswer(true)">Citizens 18+</button>
+    <button onclick="checkAnswer(false)">Only government workers</button>
+    <p id="quizResult"></p>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="card-section fade">
+    <h2>FAQs</h2>
+
+    <div class="faq-item" onclick="toggleFAQ(this)">
+        <h3>Is voting compulsory?</h3>
+        <p>No, but it is a civic duty.</p>
+    </div>
+
+    <div class="faq-item" onclick="toggleFAQ(this)">
+        <h3>Can I vote without voter ID?</h3>
+        <p>Alternative documents may be accepted.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Voting Awareness Initiative</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
